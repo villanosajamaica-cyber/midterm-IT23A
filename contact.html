@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Contact SIDLAK BANOG Dance Troupe of Northern Bukidnon State College.">
+
+    <title>Contact Us | SIDLAK BANOG</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">
+            <img src="assets/logo.png" alt="SIDLAK BANOG Logo">
+            <h2>SIDLAK BANOG</h2>
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="members.html">Members</a>
+            <a href="announcements.html">Announcements</a>
+            <a href="events.html">Events</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- CONTACT HERO -->
+        <section class="contact-hero">
+
+            <p class="subtitle">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+            <h1>CONTACT <span>US</span></h1>
+
+            <p>
+                Have questions, suggestions, or inquiries about
+                SIDLAK BANOG DANCE TROUPE? Send us a message.
+            </p>
+
+        </section>
+
+        <!-- CONTACT CONTENT -->
+        <section class="contact-section">
+
+            <div class="contact-info">
+
+                <p class="subtitle">GET IN TOUCH</p>
+
+                <h2>Let's Connect!</h2>
+
+                <p>
+                    We welcome inquiries about our organization,
+                    performances, activities, and other opportunities.
+                </p>
+
+                <div class="contact-detail">
+
+                    <h3>Organization</h3>
+
+                    <p>SIDLAK BANOG DANCE TROUPE</p>
+
+                </div>
+
+                <div class="contact-detail">
+
+                    <h3>Institution</h3>
+
+                    <p>Northern Bukidnon State College</p>
+
+                </div>
+
+                <div class="contact-detail">
+
+                    <h3>Location</h3>
+
+                    <p>Manolo Fortich, Bukidnon, Philippines</p>
+
+                </div>
+
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-container">
+
+                <h2>Send Us a Message</h2>
+
+                <form id="contactForm">
+
+                    <div class="form-group">
+
+                        <label for="name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                            minlength="2">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="subject">Subject</label>
+
+                        <select id="subject" name="subject" required>
+
+                            <option value="">Select a subject</option>
+                            <option value="General Inquiry">General Inquiry</option>
+                            <option value="Performance Inquiry">Performance Inquiry</option>
+                            <option value="Membership Inquiry">Membership Inquiry</option>
+                            <option value="Other">Other</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="message">Your Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="Write your message here..."
+                            required
+                            minlength="10"></textarea>
+
+                    </div>
+
+                    <button type="submit" class="contact-submit">
+                        SEND MESSAGE
+                    </button>
+
+                    <p
+                        id="formMessage"
+                        class="form-message"
+                        aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; <span id="year">2026</span>
+            SIDLAK BANOG DANCE TROUPE.
+            Northern Bukidnon State College.
+        </p>
+
+    </footer>
+
+</body>
+</html>
