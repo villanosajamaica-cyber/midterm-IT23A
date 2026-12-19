@@ -43,26 +43,25 @@ Technologies Used
 
 Project Structure
 
-SIDLAK-BANOG/
-│
-├── index.html
-├── about.html
-├── portfolio.html
-├── members.html
-├── announcements.html
-├── events.html
-├── contact.html
-│
-├── css/
-│   └── style.css
-│
-├── js/
-│   └── script.js
-│
-├── assets/
-│   └── logo.png
-│
-└── README.md
+SIDLAK-BANOG
+index.html
+about.html
+portfolio.html
+members.html
+announcements.html
+events.html
+contact.html
+
+css
+  style.css
+
+js
+  script.
+  
+assets
+   logo.png
+
+README.md
 
 How to Run the Project
 
