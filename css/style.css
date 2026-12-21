@@ -931,7 +931,8 @@ footer {
         text-align: center;
     }
 
-    .logo h2 {
+    .logo h2,
+    .logo span {
         font-size: 17px;
     }
 
@@ -1356,7 +1357,8 @@ nav a:focus-visible {
         height: 45px;
     }
 
-    .logo h2 {
+    .logo h2,
+    .logo span {
         font-size: 18px;
     }
 
