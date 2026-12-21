@@ -37,6 +37,7 @@ header {
     display: flex;
     align-items: center;
     gap: 12px;
+    text-decoration: none;
 }
 
 .logo img {
@@ -46,10 +47,13 @@ header {
     border-radius: 50%;
 }
 
-.logo h2 {
+.logo h2,
+.logo span {
     color: #f5d36a;
     font-size: 20px;
+    font-weight: 700;
     letter-spacing: 2px;
+    text-decoration: none;
 }
 
 
